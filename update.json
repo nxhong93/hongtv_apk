@@ -1,7 +1,7 @@
 {
-    "versionCode": 32,
-    "versionName": "5.7.8",
-    "updateUrl": "https://github.com/nxhong93/hongtv_apk/releases/download/5.7.8/hongtv.apk",
-    "updateMessage": "fix rophim + motchill",
+    "versionCode": 33,
+    "versionName": "5.7.9",
+    "updateUrl": "https://github.com/nxhong93/hongtv_apk/releases/download/5.7.9/hongtv.apk",
+    "updateMessage": "update phim hdcss",
     "isMandatory": true
 }
