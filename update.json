@@ -1,7 +1,7 @@
 {
-    "versionCode": 34,
-    "versionName": "5.8",
-    "updateUrl": "https://github.com/nxhong93/hongtv_apk/releases/download/5.8/hongTv.apk",
-    "updateMessage": "update hhpanda, yanhh3d, fix youtube",
+    "versionCode": 35,
+    "versionName": "5.8.1",
+    "updateUrl": "https://github.com/nxhong93/hongtv_apk/releases/download/5.8.1/hongtv.apk",
+    "updateMessage": "fix rophim, sctv1",
     "isMandatory": true
 }
