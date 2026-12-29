@@ -1,7 +1,7 @@
 {
-    "versionCode": 36,
-    "versionName": "5.9",
-    "updateUrl": "https://github.com/nxhong93/hongtv_apk/releases/download/5.9/hongtv.apk",
-    "updateMessage": "update animevietsub, animehay, fix kênh",
+    "versionCode": 37,
+    "versionName": "5.9.1",
+    "updateUrl": "https://github.com/nxhong93/hongtv_apk/releases/download/5.9.1/hongtv.apk",
+    "updateMessage": "fix time",
     "isMandatory": true
 }
